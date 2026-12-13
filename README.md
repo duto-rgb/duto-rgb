@@ -9,7 +9,7 @@ I like finding where things break and writing it down clearly enough that someon
 | [**QA testing portfolio**](https://github.com/duto-rgb/qa-testing-portfolio) | 10 test cases, 6 bug reports, 1 fix retested | Exploratory testing, bug reporting |
 | [**Python workflow automation**](https://github.com/duto-rgb/python-workflow-automation) | Two command-line tools with tests and CI | Python, GitHub Actions |
 | [**Support triage case study**](https://github.com/duto-rgb/support-triage-case-study) | Priority guide, escalation flow, handover template | Triage, customer service |
-| [**AI evaluation and prompting**](https://github.com/duto-rgb/ai-eval-and-prompting) | Prompts and rubric, scoring in progress | Prompt engineering, AI evaluation |
+| [**AI evaluation and prompting**](https://github.com/duto-rgb/ai-eval-and-prompting) | Two prompts compared, first pass AI-scored | Prompt engineering, AI evaluation |
 
 These are demo projects built on made-up data.
 
