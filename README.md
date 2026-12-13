@@ -1,6 +1,6 @@
 ![Orwa James: QA testing, Python automation, support triage](banner.svg)
 
-I like finding where things break and writing it down clearly enough that someone can fix it. My background is two years of guest support, plus training in DevOps, DataOps and MLOps.
+I like finding where things break and writing it down clearly enough that someone can fix it. My background is hotel customer care, plus training in DevOps, DataOps and MLOps.
 
 ## Projects
 
@@ -14,7 +14,7 @@ I like finding where things break and writing it down clearly enough that someon
 These are demo projects built on made-up data.
 
 ## Background
-- **Customer Care Representative**, Cold Springs Hotels (2022 – 2024)
+- **Customer Care Representative**, Cold Springs Hotels (Oct 2022 – Jan 2024): check-ins and check-outs, guest requests, complaints and follow-up
 - **Certificate in DevOps, DataOps and MLOps**, edX
 
 ## Contact
