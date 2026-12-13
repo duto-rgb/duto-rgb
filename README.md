@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Orwa James 👋
 
-<!--
-**duto-rgb/duto-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA tester and Python automation practitioner in Nairobi, Kenya. Open to remote work.
 
-Here are some ideas to get you started:
+## Skills in context
+| Skill | Where to see it |
+|---|---|
+| Python automation and CI | [python-workflow-automation](https://github.com/duto-rgb/python-workflow-automation) |
+| Exploratory testing and bug reporting | [qa-testing-portfolio](https://github.com/duto-rgb/qa-testing-portfolio) |
+| AI evaluation and prompt engineering | [ai-eval-and-prompting](https://github.com/duto-rgb/ai-eval-and-prompting) |
+| Customer support and issue triage | [support-triage-case-study](https://github.com/duto-rgb/support-triage-case-study) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+These are demo projects built on made-up data.
+
+## Background
+- Customer Care Representative, Cold Springs Hotels (2022 – 2024)
+- Certificate in DevOps, DataOps and MLOps (edX)
+
+## Contact
+[LinkedIn](https://linkedin.com/in/orwa-james-5949b4230)
