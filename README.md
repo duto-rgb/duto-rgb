@@ -1,20 +1,21 @@
-# Hi, I'm Orwa James 👋
+![Orwa James: QA testing, Python automation, support triage](banner.svg)
 
-QA tester and Python automation practitioner in Nairobi, Kenya. Open to remote work.
+I like finding where things break and writing it down clearly enough that someone can fix it. My background is two years of guest support, plus training in DevOps, DataOps and MLOps.
 
-## Skills in context
-| Skill | Where to see it |
-|---|---|
-| Python automation and CI | [python-workflow-automation](https://github.com/duto-rgb/python-workflow-automation) |
-| Exploratory testing and bug reporting | [qa-testing-portfolio](https://github.com/duto-rgb/qa-testing-portfolio) |
-| AI evaluation and prompt engineering | [ai-eval-and-prompting](https://github.com/duto-rgb/ai-eval-and-prompting) |
-| Customer support and issue triage | [support-triage-case-study](https://github.com/duto-rgb/support-triage-case-study) |
+## Projects
+
+| Project | What you'll find | Skills |
+|---|---|---|
+| [**QA testing portfolio**](https://github.com/duto-rgb/qa-testing-portfolio) | 10 test cases, 6 bug reports, 1 fix retested | Exploratory testing, bug reporting |
+| [**Python workflow automation**](https://github.com/duto-rgb/python-workflow-automation) | Two command-line tools with tests and CI | Python, GitHub Actions |
+| [**Support triage case study**](https://github.com/duto-rgb/support-triage-case-study) | Priority guide, escalation flow, handover template | Triage, customer service |
+| [**AI evaluation and prompting**](https://github.com/duto-rgb/ai-eval-and-prompting) | Prompts and rubric, scoring in progress | Prompt engineering, AI evaluation |
 
 These are demo projects built on made-up data.
 
 ## Background
-- Customer Care Representative, Cold Springs Hotels (2022 – 2024)
-- Certificate in DevOps, DataOps and MLOps (edX)
+- **Customer Care Representative**, Cold Springs Hotels (2022 – 2024)
+- **Certificate in DevOps, DataOps and MLOps**, edX
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/orwa-james-5949b4230)
